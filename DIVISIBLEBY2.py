@@ -1,3 +1,4 @@
 numbers = [2, 4, 6, 8, 10]
-for i in numbers:
-    print(i* 2)
+
+for num in numbers:
+    print(num * 2)
